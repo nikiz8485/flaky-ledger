@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="s1" tests="5">
+    <testcase classname="auth.Login" name="logs in &amp; out" time="0.1"/>
+    <testcase name="timeout &lt;5s&gt; &quot;x&quot; &apos;y&apos;" classname="net.Client"><failure message="boom">trace</failure></testcase>
+    <testcase classname="net.Client" name="errors"><error type="E">x</error></testcase>
+    <testcase classname="net.Client" name="skipped one"><skipped/></testcase>
+    <testcase name="no_classname"><system-out><![CDATA[<failure>not real</failure>]]></system-out></testcase>
+  </testsuite>
+  <testsuite name="s2"><testcase classname="db.Pool" name="connects"></testcase></testsuite>
+</testsuites>

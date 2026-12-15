@@ -1,0 +1,17 @@
+{
+  "description": "Tell the agent which failing tests are known flaky",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/bin/flaky-ledger.js\" hook",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+<testsuite><testcase classname="net.Client" name="test_retry_backoff"><failure>x</failure></testcase><testcase classname="app.Core" name="test_real_bug"><failure>y</failure></testcase></testsuite>

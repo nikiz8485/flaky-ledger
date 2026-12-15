@@ -1,0 +1,15 @@
+{
+  "name": "flaky-ledger",
+  "version": "0.1.0",
+  "description": "Repo-local ledger of known flaky tests, with a CI check and a Claude Code hook.",
+  "type": "module",
+  "bin": { "flaky-ledger": "bin/flaky-ledger.js" },
+  "engines": { "node": ">=20" },
+  "files": ["bin", "src", "hooks", ".claude-plugin", "examples", "README.md", "LICENSE", "CHANGELOG.md"],
+  "scripts": { "test": "node --test test/*.test.js" },
+  "keywords": ["flaky-tests", "junit", "ci", "claude-code", "claude-code-plugin", "testing"],
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/nikiz8485/flaky-ledger.git" },
+  "bugs": { "url": "https://github.com/nikiz8485/flaky-ledger/issues" },
+  "homepage": "https://github.com/nikiz8485/flaky-ledger#readme"
+}

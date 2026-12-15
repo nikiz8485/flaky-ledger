@@ -1,0 +1,14 @@
+{
+  "name": "flaky-ledger",
+  "description": "Keeps a repo-local ledger of known flaky tests and tells Claude about them when a test run mentions one.",
+  "owner": {
+    "name": "nikiz8485"
+  },
+  "plugins": [
+    {
+      "name": "flaky-ledger",
+      "source": "./",
+      "description": "Keeps a repo-local ledger of known flaky tests and tells Claude about them when a test run mentions one."
+    }
+  ]
+}

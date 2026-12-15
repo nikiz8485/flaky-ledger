@@ -1,0 +1,19 @@
+# Run tests with a JUnit reporter, then fail only on failures that are not in the ledger.
+name: test
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci
+      # Replace with your runner's JUnit output (jest-junit, vitest --reporter=junit, pytest --junitxml, ...).
+      - run: npx vitest run --reporter=junit --outputFile=junit.xml
+        continue-on-error: true
+      - run: npx flaky-ledger check junit.xml
+      # Optional: record results so reruns on the same commit can detect flaky tests.
+      # Commit .flaky-ledger.json yourself; CI does not push it.
+      - if: always()
+        run: npx flaky-ledger ingest junit.xml --commit ${{ github.sha }}
