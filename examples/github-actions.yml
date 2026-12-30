@@ -12,8 +12,8 @@ jobs:
       # Replace with your runner's JUnit output (jest-junit, vitest --reporter=junit, pytest --junitxml, ...).
       - run: npx vitest run --reporter=junit --outputFile=junit.xml
         continue-on-error: true
-      - run: npx flaky-ledger check junit.xml
+      - run: npx -y github:nikiz8485/flaky-ledger#v0.1.1 check junit.xml
       # Optional: record results so reruns on the same commit can detect flaky tests.
       # Commit .flaky-ledger.json yourself; CI does not push it.
       - if: always()
-        run: npx flaky-ledger ingest junit.xml --commit ${{ github.sha }}
+        run: npx -y github:nikiz8485/flaky-ledger#v0.1.1 ingest junit.xml --commit ${{ github.sha }}

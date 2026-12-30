@@ -1,6 +1,6 @@
 {
   "name": "flaky-ledger",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Repo-local ledger of known flaky tests, with a CI check and a Claude Code hook.",
   "type": "module",
   "bin": { "flaky-ledger": "bin/flaky-ledger.js" },

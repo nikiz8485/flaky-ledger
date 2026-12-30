@@ -1,6 +1,6 @@
 {
   "name": "flaky-ledger",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Keeps a repo-local ledger of known flaky tests and tells Claude about them when a test run mentions one.",
   "author": {
     "name": "nikiz8485"

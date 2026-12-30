@@ -13,7 +13,7 @@ Zero dependencies, Node 20 or newer.
 CLI, no install needed:
 
 ```
-npx flaky-ledger --help
+npx -y github:nikiz8485/flaky-ledger#v0.1.1 --help
 ```
 
 Claude Code plugin, via the marketplace in this repository:
@@ -119,7 +119,7 @@ History keeps at most the last 20 entries per test and exists only for tests tha
 
 ## CI example
 
-See [examples/github-actions.yml](examples/github-actions.yml): run the tests with a JUnit reporter, then `npx flaky-ledger check junit.xml`. An optional `ingest` step records results; commit the updated ledger yourself.
+See [examples/github-actions.yml](examples/github-actions.yml): run the tests with a JUnit reporter, then `npx -y github:nikiz8485/flaky-ledger#v0.1.1 check junit.xml`. An optional `ingest` step records results; commit the updated ledger yourself.
 
 ## Limits
 
